@@ -46,6 +46,13 @@ const eps = pod.episodes || [];
 const latest = eps[0];
 const epRows = eps.slice(1, 5).map((e) => `<li><a href="${esc(e.link)}"><span>${esc(e.title.replace(/ on 2 Goons$/i, ""))}</span><time>${esc(nice(e.date).replace(/, \d{4}$/, ""))}</time></a></li>`).join("");
 
+const PREVIEW = process.argv.includes("--preview");
+
+// A YouTube video, embedded with YouTube's own player (it shows the real
+// thumbnail). The designed card underneath shows if the player can't load.
+const ytFrame = (id, title, fallback) => `<div class="frame">${fallback}${PREVIEW || !id ? "" :
+  `<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}?rel=0" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>`}</div>`;
+
 const videoCards = videos.map((v) => `<div class="vid">${ytFrame(v.id, v.title, `<a class="fb" href="${esc(v.url)}"><span class="play"></span></a>`)}
   <a href="${esc(v.url)}"><b>${esc(v.title)}</b></a><time>${esc(nice(v.published))}</time></div>`).join("\n");
 
@@ -58,13 +65,8 @@ const socials = cfg.socials.map((s) => `<a href="${esc(s.url)}">${esc(s.name)}</
 const sp = cfg.special;
 const ytWatch = `https://www.youtube.com/watch?v=${esc(sp.youtubeId)}`;
 
-const PREVIEW = process.argv.includes("--preview");
 const stats = (cfg.stats || []).map((t) => `<li>${esc(t)}</li>`).join("");
 
-// A YouTube video, embedded with YouTube's own player (it shows the real
-// thumbnail). The designed card underneath shows if the player can't load.
-const ytFrame = (id, title, fallback) => `<div class="frame">${fallback}${PREVIEW || !id ? "" :
-  `<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}?rel=0" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>`}</div>`;
 
 // The club: brick wall, neon sign, spotlight on the mic, the crowd in front.
 // Replaced by a photo as soon as assets/hero.jpg exists.
