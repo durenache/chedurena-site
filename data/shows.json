@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:13:20.667Z",
+  "updated": "2026-12-03T18:15:33.526Z",
   "shows": [
     {
       "date": "2027-01-08",
@@ -81,6 +81,15 @@
       "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-217005",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/21d1202a-426e-4313-a085-3199b1f45cb0"
+    },
+    {
+      "date": "2027-04-10",
+      "time": "9:30 PM",
+      "city": "Edmonton, AB",
+      "venue": "The Comic Strip Live",
+      "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-217006",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/b6fddfd8-5795-48f7-99b6-3f2fea8c4df2"
     },
     {
       "date": "2027-04-11",
