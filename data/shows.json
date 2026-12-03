@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:42:58.170Z",
+  "updated": "2026-12-03T18:13:20.667Z",
   "shows": [
     {
       "date": "2027-01-08",
@@ -45,6 +45,42 @@
       "ticketUrl": "https://laughshopcalgary.com/details/?slug=homegrown",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/925c5dd6-06c9-4696-8fd1-cf8afcef5c49"
+    },
+    {
+      "date": "2027-04-08",
+      "time": "7:30 PM",
+      "city": "Edmonton, AB",
+      "venue": "The Comic Strip Live",
+      "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-216998",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/84f8def6-ee78-43ac-92d1-c66a8b514824"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "7:30 PM",
+      "city": "Edmonton, AB",
+      "venue": "The Comic Strip Live",
+      "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-217000",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/cf9fc07d-5e85-45a5-868b-58b1c46bb7f6"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "9:45 PM",
+      "city": "Edmonton, AB",
+      "venue": "The Comic Strip Live",
+      "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-217004",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/928fde40-dd00-452e-a2ad-8b6edc364d6a"
+    },
+    {
+      "date": "2027-04-10",
+      "time": "7 PM",
+      "city": "Edmonton, AB",
+      "venue": "The Comic Strip Live",
+      "ticketUrl": "https://www.tixr.com/groups/comicstripedmonton/events/homegrown-live-comedy-tour-2027-217005",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/21d1202a-426e-4313-a085-3199b1f45cb0"
     },
     {
       "date": "2027-04-11",
