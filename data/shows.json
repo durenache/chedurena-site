@@ -1,4 +1,59 @@
 {
-  "updated": "2026-12-03T16:51:23.140Z",
-  "shows": []
+  "updated": "2026-12-03T17:42:58.170Z",
+  "shows": [
+    {
+      "date": "2027-01-08",
+      "time": "7 PM",
+      "city": "Tulsa, OK",
+      "venue": "Loony Bin Comedy Club - Tulsa",
+      "ticketUrl": "https://standupmedia.com/newreservations/?club=bca30415-8e4e-4ec5-817d-52222ac57427&c=f5917075-8570-4e9d-8d75-1ff8fd1711a7&sid=8105aa68-16c2-4b57-891c-f613b3ea869d",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/0b8393d9-9cf9-4e1d-ace7-0fa94a70eefa"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "9:30 PM",
+      "city": "Tulsa, OK",
+      "venue": "Loony Bin Comedy Club - Tulsa",
+      "ticketUrl": "https://standupmedia.com/newreservations/?club=bca30415-8e4e-4ec5-817d-52222ac57427&c=f5917075-8570-4e9d-8d75-1ff8fd1711a7&sid=a996d984-1c8b-4e9f-8891-a4222d0a18ad",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/2953598a-762e-44fa-96a7-23de818b28e0"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "6 PM",
+      "city": "Tulsa, OK",
+      "venue": "Loony Bin Comedy Club - Tulsa",
+      "ticketUrl": "https://standupmedia.com/newreservations/?club=bca30415-8e4e-4ec5-817d-52222ac57427&c=f5917075-8570-4e9d-8d75-1ff8fd1711a7&sid=4b382606-8912-4d91-9090-328a941f2456",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/cd966fd4-8fc5-456a-8aa7-a8fb07395101"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "8:30 PM",
+      "city": "Tulsa, OK",
+      "venue": "Loony Bin Comedy Club - Tulsa",
+      "ticketUrl": "https://standupmedia.com/newreservations/?club=bca30415-8e4e-4ec5-817d-52222ac57427&c=f5917075-8570-4e9d-8d75-1ff8fd1711a7&sid=d48367b4-dd1d-46e5-a616-cfe07c77aec7",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/38026af5-ede5-456b-aa00-fb56054b974e"
+    },
+    {
+      "date": "2027-04-07",
+      "time": "8 PM",
+      "city": "Calgary, AB",
+      "venue": "Laugh Shop Calgary",
+      "ticketUrl": "https://laughshopcalgary.com/details/?slug=homegrown",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/925c5dd6-06c9-4696-8fd1-cf8afcef5c49"
+    },
+    {
+      "date": "2027-04-11",
+      "time": "8 PM",
+      "city": "Calgary, AB",
+      "venue": "Laugh Shop Calgary",
+      "ticketUrl": "https://laughshopcalgary.com/details/?slug=homegrown",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/503bb890-450c-4353-94a2-a84e291046f4"
+    }
+  ]
 }
