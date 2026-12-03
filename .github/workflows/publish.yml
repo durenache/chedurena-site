@@ -1,0 +1,60 @@
+name: Update and publish site
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours: pull new shows, videos and episodes
+  push:
+    branches: [main]         # any edit to the site goes live straight away
+  workflow_dispatch:         # "Run workflow" button for a refresh on demand
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install the headless browser used to read Punchup
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Refresh tour dates, videos and podcast
+        run: node scripts/update-data.mjs
+
+      - name: Save new data to the repo
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update tour dates, videos and podcast" && git push)
+
+      - name: Build
+        run: node scripts/build.mjs
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
