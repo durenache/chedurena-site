@@ -10,7 +10,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { extractShows, normalizeShows } from "./punchup-parse.mjs";
+import { extractShows, normalizeShows } from "./punchup-parse.mjs"; import { standupVideos } from "./standup.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -42,7 +42,7 @@ const attr = (xml, name, a) => {
 const blocks = (xml, name) => xml.match(new RegExp(`<${name}[\\s>][\\s\\S]*?</${name}>`, "g")) || [];
 
 // ---------- YouTube ----------
-async function updateVideos() {
+async function updateVideos() { if (config.youtube.standupPlaylist) { const picks = (await standupVideos(config.youtube.standupPlaylist)).filter((v) => v.id !== config.special.youtubeId).slice(0, 6); await writeJSON("videos.json", { updated: new Date().toISOString(), playlist: config.youtube.standupPlaylist, videos: picks }); console.log(`videos: ${picks.length} stand-up clips saved`); return; }
   let id = config.youtube.channelId;
   if (!id) {
     const html = await get(`https://www.youtube.com/@${config.youtube.handle}`);
