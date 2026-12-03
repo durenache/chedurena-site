@@ -30,15 +30,15 @@ const today = new Date().toISOString().slice(0, 10);
 const upcoming = shows.filter((s) => s.date >= today);
 const next = upcoming[0];
 
-const tourRows = upcoming.map((s) => {
+const direct = (u) => (u && !/punchup\.live/i.test(u) ? u : ""); const tourRows = upcoming.map((s) => {
   const p = parts(s.date);
   const sold = s.status === "sold_out";
   return `<li class="show${sold ? " sold" : ""}">
   <div class="when"><span class="d">${p.d}</span><span class="m">${p.mon}</span><span class="wd">${p.wd}${s.time ? " · " + esc(s.time) : ""}</span></div>
   <div class="where"><b>${esc(s.city)}</b><span>${esc(s.venue)}</span></div>
   ${sold
-    ? `<a class="btn ghost" href="${esc(s.eventUrl || s.ticketUrl)}">Sold out · waitlist</a>`
-    : `<a class="btn" href="${esc(s.ticketUrl)}">Tickets</a>`}
+    ? `<a class="btn ghost" href="${esc(direct(s.ticketUrl) || "#tour")}">Sold out</a>`
+    : `${direct(s.ticketUrl) ? `<a class="btn" href="${esc(direct(s.ticketUrl))}">Tickets</a>` : `<span class="btn ghost">Tickets soon</span>`}`}
 </li>`;
 }).join("\n");
 
@@ -270,12 +270,12 @@ footer a:hover{color:var(--red)}
 
 ${next ? `<div class="next"><div class="wrap">
   <b>Next show</b><span>${esc(parts(next.date).wd)}, ${esc(nice(next.date))} · ${esc(next.city)} · ${esc(next.venue)}</span>
-  <a href="${esc(next.ticketUrl)}">Get tickets</a>
+  ${direct(next.ticketUrl) ? `<a href="${esc(direct(next.ticketUrl))}">Get tickets</a>` : ""}
 </div></div>` : ""}
 
 <section id="tour"><div class="wrap">
-  <div class="head"><h2>On tour</h2><p>Dates come straight from <a href="https://punchup.live/${esc(cfg.punchup)}">Punchup</a> and update on their own.</p></div>
-  ${upcoming.length ? `<ul class="shows">${tourRows}</ul>` : `<div class="empty">New dates are on the way. Follow on <a href="https://punchup.live/${esc(cfg.punchup)}">Punchup</a> to hear first.</div>`}
+  <div class="head"><h2>On tour</h2><p>Tap tickets to buy straight from the venue.</p></div>
+  ${upcoming.length ? `<ul class="shows">${tourRows}</ul>` : `<div class="empty">New dates are on the way. Check back soon.</div>`}
 </div></section>
 
 <section class="special" id="special"><div class="wrap">
