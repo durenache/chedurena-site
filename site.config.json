@@ -1,0 +1,79 @@
+{
+  "name": "Che Durena",
+  "domain": "chedurena.com",
+  "tagline": "Over 8 million followers, a billion views and a brand new hour. Catch it live.",
+  "punchup": "chedurena",
+  "youtube": {
+    "handle": "chedurena",
+    "channelId": ""
+  },
+  "podcast": {
+    "name": "2 Goons",
+    "cohost": "JJ Liberman",
+    "appleId": "1818637111",
+    "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
+    "spotifyUrl": "https://open.spotify.com/show/4x0SfCcykgfyHYwA1v7Jnz",
+    "youtubeUrl": "https://www.youtube.com/@2goonspod",
+    "feedUrl": "https://anchor.fm/s/1055878ec/podcast/rss",
+    "youtubeChannelId": ""
+  },
+  "special": {
+    "title": "How to Make Your Balls Bigger",
+    "blurb": "Che's full hour special, out now on LOL! Stand-Up, Kevin Hart's comedy network.",
+    "youtubeId": "TQ6Pr3PsN9c",
+    "runtime": "54 min"
+  },
+  "socials": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/chedurena"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@chedurena"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@chedurena"
+    },
+    {
+      "name": "X",
+      "url": "https://twitter.com/CheDurena"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://www.twitch.tv/littledinkynews"
+    },
+    {
+      "name": "Punchup",
+      "url": "https://punchup.live/chedurena"
+    }
+  ],
+  "contacts": [
+    {
+      "role": "Management",
+      "name": "Rachel Williams",
+      "email": "r.helix@bep-la.com"
+    },
+    {
+      "role": "Agent \u00b7 WME",
+      "name": "Silvio Lund",
+      "email": "SLund@WMEAgency.com"
+    },
+    {
+      "role": "Agent \u00b7 WME",
+      "name": "Andrew Russell",
+      "email": "Russ@WMEAgency.com"
+    },
+    {
+      "role": "Brand partnerships",
+      "name": "Rachel Williams",
+      "email": "r.helix@bep-la.com"
+    }
+  ],
+  "stats": [
+    "8M+ followers",
+    "1B+ views",
+    "Hosted the JFL Nasty Show"
+  ]
+}

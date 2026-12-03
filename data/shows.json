@@ -1,0 +1,9 @@
+{
+  "updated": "",
+  "note": "Placeholder until the first Punchup sync replaces this file.",
+  "shows": [
+    { "date": "2027-04-08", "time": "", "city": "Edmonton, AB", "venue": "The Comic Strip, West Edmonton Mall", "ticketUrl": "https://punchup.live/chedurena", "status": "on_sale", "eventUrl": "" },
+    { "date": "2027-04-09", "time": "", "city": "Edmonton, AB", "venue": "The Comic Strip, West Edmonton Mall", "ticketUrl": "https://punchup.live/chedurena", "status": "on_sale", "eventUrl": "" },
+    { "date": "2027-04-10", "time": "", "city": "Edmonton, AB", "venue": "The Comic Strip, West Edmonton Mall", "ticketUrl": "https://punchup.live/chedurena", "status": "on_sale", "eventUrl": "" }
+  ]
+}
