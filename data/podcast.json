@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-03T16:00:00Z",
+  "updated": "2026-12-03T16:44:57.488Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
-  "youtube": null,
+  "youtube": {
+    "id": "HhobyuF_1q0",
+    "title": "She Studied How to Cure AIDS in Biochem Before Starting OnlyFans – Gemma Wren on 2 Goons",
+    "published": "2026-12-02",
+    "url": "https://www.youtube.com/watch?v=HhobyuF_1q0"
+  },
   "episodes": [
     {
       "title": "#149 She Studied How to Cure AIDS in Biochem Before Starting OnlyFans – Gemma Wren on 2 Goons",
@@ -37,6 +42,13 @@
       "duration": "01:13:39",
       "audio": "https://anchor.fm/s/1055878ec/podcast/play/129717383/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437099253-44100-2-a5824c5c4697b.mp3",
       "link": "https://podcasters.spotify.com/pod/show/2-goons/episodes/145-She-Returns-Dildos-on-Amazon--Got-Cast-as-Tit-Woman--Hailey-Rose-on-2-Goons-e3sl5m7"
+    },
+    {
+      "title": "#143 Her Husband Encouraged Her to Try Boy-Girl Porn & She Went From Teaching to Brazzers – Courtney Tillia on 2 Goons",
+      "date": "2026-11-11",
+      "duration": "01:11:36",
+      "audio": "https://anchor.fm/s/1055878ec/podcast/play/129279955/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436519621-44100-2-26ccd0b08be538.mp3",
+      "link": "https://podcasters.spotify.com/pod/show/2-goons/episodes/143-Her-Husband-Encouraged-Her-to-Try-Boy-Girl-Porn--She-Went-From-Teaching-to-Brazzers--Courtney-Tillia-on-2-Goons-e3s7qgj"
     }
   ]
 }

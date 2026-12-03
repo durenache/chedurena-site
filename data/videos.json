@@ -1,1 +1,42 @@
-{ "updated": "", "channelId": "", "videos": [] }
+{
+  "updated": "2026-12-03T16:44:56.798Z",
+  "channelId": "UCQrIg8jaEkrd-LYIaW3Qylw",
+  "videos": [
+    {
+      "id": "PxE8Ni_cH9g",
+      "title": "Che & Cam MESS UP BIG! The Accidental Banishment of Halsin?!",
+      "published": "2024-02-16",
+      "url": "https://www.youtube.com/watch?v=PxE8Ni_cH9g"
+    },
+    {
+      "id": "7aPalVYmd4E",
+      "title": "The Closest Call Ever in BG3 Honour Mode",
+      "published": "2024-02-13",
+      "url": "https://www.youtube.com/watch?v=7aPalVYmd4E"
+    },
+    {
+      "id": "zrN8o-U27wM",
+      "title": "Consensual Tentacle Activity 🪼🪼 | Baldur's Gate 3",
+      "published": "2024-02-09",
+      "url": "https://www.youtube.com/watch?v=zrN8o-U27wM"
+    },
+    {
+      "id": "wG64LKH2D8k",
+      "title": "Baldur's Gate 3! | EP 8 - What goes around comes around!",
+      "published": "2023-11-22",
+      "url": "https://www.youtube.com/watch?v=wG64LKH2D8k"
+    },
+    {
+      "id": "tC87D4sIvlw",
+      "title": "Baldur's Gate 3! | EP 8 - Didn't See This Coming",
+      "published": "2023-10-28",
+      "url": "https://www.youtube.com/watch?v=tC87D4sIvlw"
+    },
+    {
+      "id": "vUw9kYLWRRk",
+      "title": "Baldur's Gate 3! | EP 7 - The New BIG BAD!",
+      "published": "2023-10-14",
+      "url": "https://www.youtube.com/watch?v=vUw9kYLWRRk"
+    }
+  ]
+}
