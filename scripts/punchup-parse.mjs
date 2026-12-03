@@ -117,7 +117,7 @@ export function normalizeShows(raw, today = new Date()) {
       time: s.time,
       city: s.city,
       venue: s.venue,
-      ticketUrl: s.ticketUrl || s.eventUrl,
+      ticketUrl: s.ticketUrl || "",
       status: s.status,
       eventUrl: s.eventUrl,
     });
