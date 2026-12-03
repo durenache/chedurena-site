@@ -310,7 +310,7 @@ ${next ? `<div class="next"><div class="wrap">
 </div></section>
 
 ${videos.length ? `<section id="videos"><div class="wrap">
-  <div class="head"><h2>Latest videos</h2><a class="btn ghost" href="https://www.youtube.com/@${esc(cfg.youtube.handle)}">YouTube channel</a></div>
+  <div class="head"><h2>Stand-up clips</h2><a class="btn ghost" href="https://www.youtube.com/@${esc(cfg.youtube.handle)}">YouTube channel</a></div>
   <div class="vids">${videoCards}</div>
 </div></section>` : ""}
 
