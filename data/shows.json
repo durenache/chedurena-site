@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:20:51.528Z",
+  "updated": "2026-12-10T19:56:09.511Z",
   "shows": [
     {
       "date": "2027-01-08",
@@ -36,6 +36,60 @@
       "ticketUrl": "https://standupmedia.com/newreservations/?club=bca30415-8e4e-4ec5-817d-52222ac57427&c=f5917075-8570-4e9d-8d75-1ff8fd1711a7&sid=d48367b4-dd1d-46e5-a616-cfe07c77aec7",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/38026af5-ede5-456b-aa00-fb56054b974e"
+    },
+    {
+      "date": "2027-03-04",
+      "time": "7 PM",
+      "city": "Montréal, QC",
+      "venue": "Théâtre Sainte-Catherine",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005618120789?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/e57c4915-1140-4ac5-a380-631bb50537b2"
+    },
+    {
+      "date": "2027-03-04",
+      "time": "9:30 PM",
+      "city": "Montréal, QC",
+      "venue": "Théâtre Sainte-Catherine",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005618321389?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/0c28e171-a7da-4889-be1b-5d85fe04a811"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "7:30 PM",
+      "city": "Ottawa, ON",
+      "venue": "SAW",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005497166010?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/73f4abdc-298e-46d0-b62f-9330f52db47b"
+    },
+    {
+      "date": "2027-03-06",
+      "time": "10 PM",
+      "city": "Ottawa, ON",
+      "venue": "SAW",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005515784699?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/ebb936ec-3d27-461f-a905-526689e7034b"
+    },
+    {
+      "date": "2027-03-19",
+      "time": "7 PM",
+      "city": "Vancouver, Canada",
+      "venue": "The Wise Hall",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005517490802?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/5ad6a77c-05e7-481a-86b2-0d0e4ed4d37a"
+    },
+    {
+      "date": "2027-03-19",
+      "time": "9:30 PM",
+      "city": "Vancouver, Canada",
+      "venue": "The Wise Hall",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005517503841?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/fa27d92c-c708-4dbd-95c4-651c2705a970"
     },
     {
       "date": "2027-04-07",
@@ -99,6 +153,15 @@
       "ticketUrl": "https://laughshopcalgary.com/details/?slug=homegrown",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/503bb890-450c-4353-94a2-a84e291046f4"
+    },
+    {
+      "date": "2027-05-01",
+      "time": "7 PM",
+      "city": "Regina, SK",
+      "venue": "The Artesian",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005922389866?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/f826e930-44be-40a2-8e3d-93386ce27ae0"
     }
   ]
 }
