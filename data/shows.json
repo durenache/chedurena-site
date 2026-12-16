@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:26:46.897Z",
+  "updated": "2026-12-16T19:08:08.834Z",
   "shows": [
     {
       "date": "2027-01-08",
@@ -207,6 +207,15 @@
       "ticketUrl": "https://laughshopcalgary.com/details/?slug=homegrown",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/503bb890-450c-4353-94a2-a84e291046f4"
+    },
+    {
+      "date": "2027-04-30",
+      "time": "7 PM",
+      "city": "Saskatoon, SK",
+      "venue": "The Broadway Theatre",
+      "ticketUrl": "https://broadwaytheatre.ca/events?p=event&event=4462",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/bd80d8cc-b134-42cc-a301-0cc7500ac97e"
     },
     {
       "date": "2027-05-01",
