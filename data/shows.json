@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:08:08.834Z",
+  "updated": "2026-12-17T01:28:19.928Z",
   "shows": [
     {
       "date": "2027-01-08",
@@ -225,6 +225,42 @@
       "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2005922389866?aff=che",
       "status": "on_sale",
       "eventUrl": "https://punchup.live/e/f826e930-44be-40a2-8e3d-93386ce27ae0"
+    },
+    {
+      "date": "2027-05-07",
+      "time": "7 PM",
+      "city": "St. John's, NL",
+      "venue": "Station Lounge",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2006912887471?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/4a1ea244-f6d9-449e-b81d-8dd76670caeb"
+    },
+    {
+      "date": "2027-05-07",
+      "time": "9:30 PM",
+      "city": "St. John's, NL",
+      "venue": "Station Lounge",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2006913258581?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/30d9a706-e5da-4e04-87bd-989197dc0766"
+    },
+    {
+      "date": "2027-05-08",
+      "time": "7 PM",
+      "city": "St. John's, NL",
+      "venue": "Station Lounge",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2006913259584?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/6166331a-5987-471c-a81f-d7bb87143a7e"
+    },
+    {
+      "date": "2027-05-08",
+      "time": "9:30 PM",
+      "city": "St. John's, NL",
+      "venue": "Station Lounge",
+      "ticketUrl": "https://www.eventbrite.ca/e/andrew-packer-che-durena-jacob-balshin-live-homegrown-comedy-tour-tickets-2006913266605?aff=che",
+      "status": "on_sale",
+      "eventUrl": "https://punchup.live/e/1fb190f2-1680-4b90-9b41-fd54eea02901"
     }
   ]
 }
