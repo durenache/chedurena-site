@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-20T07:23:35.145Z",
+  "updated": "2026-12-20T13:17:15.797Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
-  "youtube": null,
+  "youtube": {
+    "id": "kSJvK7qjduo",
+    "title": "The Biggest and Smallest Boobs in Milk Mansion ft. Jack & Jaime | Two Goons",
+    "published": "2026-12-17",
+    "url": "https://www.youtube.com/watch?v=kSJvK7qjduo"
+  },
   "episodes": [
     {
       "title": "The Biggest and Smallest Boobs in Milk Mansion ft. Jack & Jaime | Two Goons",
