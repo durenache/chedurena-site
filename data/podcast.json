@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-24T19:14:23.793Z",
+  "updated": "2026-12-25T01:30:55.928Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
   "youtube": {
-    "id": "IuiLEozBZ64",
-    "title": "She Caught Her Ex Cheating With a Man & Went to Jail for Smuggling Coke – Jeane Marie on 2 Goons",
-    "published": "2026-12-21",
-    "url": "https://www.youtube.com/watch?v=IuiLEozBZ64"
+    "id": "49prT3LhbL0",
+    "title": "She Had Three Kids Before She Was 20 – Venomous Dolly on 2 Goons",
+    "published": "2026-12-24",
+    "url": "https://www.youtube.com/watch?v=49prT3LhbL0"
   },
   "episodes": [
+    {
+      "title": "She Had Three Kids Before She Was 20 – Venomous Dolly on 2 Goons",
+      "date": "2026-12-24",
+      "duration": "00:58:41",
+      "audio": "https://anchor.fm/s/1055878ec/podcast/play/132153394/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440443150-44100-2-0426ba960ed168.mp3",
+      "link": "https://podcasters.spotify.com/pod/show/2-goons/episodes/She-Had-Three-Kids-Before-She-Was-20--Venomous-Dolly-on-2-Goons-e3uvgji"
+    },
     {
       "title": "She Caught Her Ex Cheating With a Man & Went to Jail for Smuggling Coke – Jeane Marie on 2 Goons",
       "date": "2026-12-21",
@@ -42,13 +49,6 @@
       "duration": "00:56:38",
       "audio": "https://anchor.fm/s/1055878ec/podcast/play/130970372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438813684-44100-2-394ed9ca64e668.mp3",
       "link": "https://podcasters.spotify.com/pod/show/2-goons/episodes/150-Her-Boss-Hit-on-Her-by-Spraying-Salmon-Sperm--She-Left-Environmental-Science-for-OnlyFans--Emmie-Christina-on-2-Goons-e3trda4"
-    },
-    {
-      "title": "#149 She Studied How to Cure AIDS in Biochem Before Starting OnlyFans – Gemma Wren on 2 Goons",
-      "date": "2026-12-02",
-      "duration": "00:49:43",
-      "audio": "https://anchor.fm/s/1055878ec/podcast/play/130544335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438223838-44100-2-ab10ba9d25846.mp3",
-      "link": "https://podcasters.spotify.com/pod/show/2-goons/episodes/149-She-Studied-How-to-Cure-AIDS-in-Biochem-Before-Starting-OnlyFans--Gemma-Wren-on-2-Goons-e3ted8f"
     }
   ]
 }
