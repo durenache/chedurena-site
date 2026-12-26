@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-26T07:31:49.328Z",
+  "updated": "2026-12-26T13:15:11.246Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
-  "youtube": null,
+  "youtube": {
+    "id": "49prT3LhbL0",
+    "title": "She Had Three Kids Before She Was 20 – Venomous Dolly on 2 Goons",
+    "published": "2026-12-24",
+    "url": "https://www.youtube.com/watch?v=49prT3LhbL0"
+  },
   "episodes": [
     {
       "title": "She Had Three Kids Before She Was 20 – Venomous Dolly on 2 Goons",
