@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-29T07:44:50.871Z",
+  "updated": "2026-12-29T13:28:38.606Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
-  "youtube": null,
+  "youtube": {
+    "id": "TmpKNmu4qQA",
+    "title": "She Gave Up a Full-Ride Scholarship for Porn – Lulu Chu on 2 Goons",
+    "published": "2026-12-28",
+    "url": "https://www.youtube.com/watch?v=TmpKNmu4qQA"
+  },
   "episodes": [
     {
       "title": "She Gave Up a Full-Ride Scholarship for Porn – Lulu Chu on 2 Goons",
