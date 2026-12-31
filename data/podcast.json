@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-31T07:40:22.272Z",
+  "updated": "2026-12-31T13:25:25.544Z",
   "appleUrl": "https://podcasts.apple.com/podcast/2-goons/id1818637111",
-  "youtube": null,
+  "youtube": {
+    "id": "awHLGhxl5cM",
+    "title": "Her Mom Kept Finding Her Viral Videos – Mira Scarlett on 2 Goons",
+    "published": "2026-12-30",
+    "url": "https://www.youtube.com/watch?v=awHLGhxl5cM"
+  },
   "episodes": [
     {
       "title": "Her Mom Kept Finding Her Viral Videos – Mira Scarlett on 2 Goons",
